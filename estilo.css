@@ -21,7 +21,7 @@ h1,h2,h3{text-wrap:balance}
 @media (max-width:1000px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))!important}.w3{grid-column:auto}}
 .navx::-webkit-scrollbar{display:none}
 @media (max-width:1279px){.pill{display:none!important}.only-m{display:inline}}@media (max-width:1120px){.hdr{padding:10px clamp(20px,3vw,32px)!important}.hdr-r{order:2}.navx{order:3}.navx{flex-wrap:nowrap!important;overflow-x:auto;width:100%;gap:4px 22px!important;scrollbar-width:none;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:36px;box-sizing:border-box}}
-@media (max-width:640px){.kpi{grid-template-columns:minmax(0,1fr)!important}.w2,.w3{grid-column:auto}.kpi>div,#aporto article{min-height:0!important}}
+@media (max-width:640px){#inicio [data-picture-slot]{flex:0 0 50%!important}.kpi{grid-template-columns:minmax(0,1fr)!important}.w2,.w3{grid-column:auto}.kpi>div,#aporto article{min-height:0!important}}
 @supports (animation-timeline: view()){@media screen and (prefers-reduced-motion: no-preference){
 main{--py:1}
 @media (max-width:640px){main{--py:.45}}
