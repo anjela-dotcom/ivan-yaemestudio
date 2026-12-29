@@ -7,6 +7,4 @@ if(a===act)return;act=a;var nav=hdr.querySelector('.navx');
 nav.querySelectorAll('a').forEach(function(l){if(l.getAttribute('href')==='#'+a){l.setAttribute('aria-current','true');if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=l.offsetLeft-nav.offsetLeft-20}else l.removeAttribute('aria-current')})}
 document.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(spy)},{passive:true});
 window.addEventListener('resize',pad);pad();spy();
-var b=document.querySelector('.mqb'),q=document.querySelector('.mq');
-b.addEventListener('click',function(){var off=q.classList.toggle('off');b.setAttribute('aria-pressed',off)});
 })();
